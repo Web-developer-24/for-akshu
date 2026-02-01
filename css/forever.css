@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: #fff;
+  }
+  
+  /* 🌈 ANIMATED BACKGROUND */
+  .bg {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(
+      120deg,
+      #ff0080,
+      #7928ca,
+      #2afadf,
+      #ff8c00
+    );
+    background-size: 400% 400%;
+    animation: gradientFlow 12s ease infinite;
+    z-index: -1;
+  }
+  
+  @keyframes gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  /* SCENES */
+  .scene {
+    min-height: 100vh;
+    padding: 120px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+  /* TEXT BASE */
+  .scene p,
+  .scene h1,
+  .scene h2 {
+    opacity: 0;
+  }
+  
+  /* INTRO */
+  .pop {
+    font-size: 72px;
+    letter-spacing: 4px;
+    animation: popIn 1.2s ease forwards;
+    text-shadow: 0 0 40px rgba(255,255,255,0.9);
+  }
+  
+  .slide-up {
+    font-size: 22px;
+    margin-top: 20px;
+    animation: slideUp 1.2s ease forwards;
+    animation-delay: 0.5s;
+  }
+  
+  /* ROTATE */
+  .rotate {
+    font-size: 30px;
+    animation: rotateIn 1.2s ease forwards;
+  }
+  
+  /* SLIDE LEFT */
+  .slide-left {
+    font-size: 28px;
+    animation: slideLeft 1.2s ease forwards;
+  }
+  
+  /* SCALE */
+  .scale {
+    font-size: 30px;
+    animation: scaleIn 1.2s ease forwards;
+  }
+  
+  /* NAME SECTION */
+  .name h2 {
+    font-size: 64px;
+    margin-bottom: 10px;
+  }
+  
+  .glow {
+    animation: glowIn 1.5s ease forwards;
+    color: #fff;
+  }
+  
+  .pulse {
+    font-size: 28px;
+    animation: pulseIn 2s ease infinite forwards;
+  }
+  
+  /* WAVE */
+  .wave {
+    font-size: 28px;
+    animation: waveIn 1.4s ease forwards;
+  }
+  
+  /* FINALE */
+  .explode {
+    font-size: 56px;
+    color: #fff;
+    animation: explodeIn 1.5s ease forwards;
+    text-shadow:
+      0 0 30px #fff,
+      0 0 60px #ff4ecd,
+      0 0 100px #ff8c00;
+  }
+  
+  /* ANIMATIONS */
+  @keyframes popIn {
+    from { transform: scale(0.3); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+  
+  @keyframes slideUp {
+    from { transform: translateY(60px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  
+  @keyframes rotateIn {
+    from { transform: rotate(-90deg) scale(0.5); opacity: 0; }
+    to { transform: rotate(0) scale(1); opacity: 1; }
+  }
+  
+  @keyframes slideLeft {
+    from { transform: translateX(-100px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+  }
+  
+  @keyframes scaleIn {
+    from { transform: scale(0.2); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+  
+  @keyframes glowIn {
+    from { opacity: 0; text-shadow: none; }
+    to {
+      opacity: 1;
+      text-shadow:
+        0 0 20px #fff,
+        0 0 40px #ff4ecd,
+        0 0 80px #7928ca;
+    }
+  }
+  
+  @keyframes pulseIn {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+  }
+  
+  @keyframes waveIn {
+    from { transform: translateY(60px) skewY(6deg); opacity: 0; }
+    to { transform: translateY(0) skewY(0); opacity: 1; }
+  }
+  
+  @keyframes explodeIn {
+    from { transform: scale(0.1) rotate(180deg); opacity: 0; }
+    to { transform: scale(1) rotate(0); opacity: 1; }
+  }
+  
